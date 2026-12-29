@@ -8,6 +8,8 @@ on:
 jobs:
   verify:
     runs-on: ubuntu-latest
+    env:
+      BLOOD_TOOLCHAIN: local
     steps:
       - uses: actions/checkout@v4
 
