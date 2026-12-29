@@ -1945,6 +1945,18 @@
       "stars_delta": 0
     },
     {
+      "name": "bsoup",
+      "slug": "dallas-ng/bsoup",
+      "category": "libraries",
+      "description": "Port of Python's Beautiful Soup that parses, searches, edits and prints HTML and XML.",
+      "stars": 4,
+      "homepage": "https://bsoup.dallasng.me/",
+      "license": "MIT",
+      "archived": false,
+      "toolchain": "0.0.25",
+      "stars_delta": 0
+    },
+    {
       "name": "blood-zed",
       "slug": "WillCraig/blood-zed",
       "category": "editors-packaging",
