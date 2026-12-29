@@ -1897,6 +1897,18 @@
       "stars_delta": 0
     },
     {
+      "name": "Vein (File Explorer)",
+      "slug": "davidsmorais/vein",
+      "category": "ui-mobile",
+      "description": "Native Windows file explorer written in Blood.",
+      "stars": 6,
+      "homepage": "",
+      "license": "",
+      "archived": false,
+      "toolchain": "",
+      "stars_delta": 0
+    },
+    {
       "name": "vscode-blood",
       "slug": "LegacyCodeHQ/vscode-blood",
       "category": "editors-packaging",
@@ -1914,6 +1926,18 @@
       "category": "editors-packaging",
       "description": "Nix packaging for Blood including a buildBloodPackage helper.",
       "stars": 5,
+      "homepage": "",
+      "license": "MIT",
+      "archived": false,
+      "toolchain": "",
+      "stars_delta": 0
+    },
+    {
+      "name": "bloodfetch (Git Snapshot)",
+      "slug": "0xmmhh/bloodfetch",
+      "category": "cli-tui",
+      "description": "Onefetch rewritten in Blood: terminal snapshot of local Git repo commits, contributors, languages, and 30-day activity.",
+      "stars": 4,
       "homepage": "",
       "license": "MIT",
       "archived": false,
@@ -1957,6 +1981,30 @@
       "stars_delta": 1
     },
     {
+      "name": "spattershot",
+      "slug": "ahmethacibalgil/spattershot",
+      "category": "ui-mobile",
+      "description": "Cross-platform screenshot tool written in Blood with on-device OCR redaction of sensitive text.",
+      "stars": 2,
+      "homepage": "",
+      "license": "MIT",
+      "archived": false,
+      "toolchain": "0.0.26",
+      "stars_delta": 0
+    },
+    {
+      "name": "Rubro",
+      "slug": "caionunespn/rubro",
+      "category": "ui-mobile",
+      "description": "Copy-paste UI components for iOS and Android apps built with Blood Native.",
+      "stars": 2,
+      "homepage": "https://rubro-ui.pages.dev",
+      "license": "MIT",
+      "archived": false,
+      "toolchain": "",
+      "stars_delta": 0
+    },
+    {
       "name": "bloodfmt",
       "slug": "devalade/bloodfmt",
       "category": "editors-packaging",
@@ -1981,6 +2029,30 @@
       "stars_delta": 0
     },
     {
+      "name": "trauma",
+      "slug": "davidsmorais/trauma",
+      "category": "ai-agents",
+      "description": "Meeting transcriber written in Blood with AI-generated notes and summaries.",
+      "stars": 1,
+      "homepage": "",
+      "license": "",
+      "archived": false,
+      "toolchain": "0.0.26",
+      "stars_delta": 0
+    },
+    {
+      "name": "blood-bindgen",
+      "slug": "DiegoCraft26/blood-bindgen",
+      "category": "editors-packaging",
+      "description": "Generates Blood bindings from C headers and verifies hand-written bindings against C declarations.",
+      "stars": 1,
+      "homepage": "https://pypi.org/project/blood-bindgen/",
+      "license": "MIT",
+      "archived": false,
+      "toolchain": "",
+      "stars_delta": 0
+    },
+    {
       "name": "blood-ts-mode",
       "slug": "GodJeam/blood-ts-mode",
       "category": "editors-packaging",
@@ -1988,6 +2060,18 @@
       "stars": 1,
       "homepage": "",
       "license": "MIT",
+      "archived": false,
+      "toolchain": "",
+      "stars_delta": 0
+    },
+    {
+      "name": "BloodLoss",
+      "slug": "LevitateOS/bloodloss",
+      "category": "systems-runtimes",
+      "description": "AI-managed Linux distribution tools with rollback safety written in Blood.",
+      "stars": 1,
+      "homepage": "https://levitateos.org/bloodloss/",
+      "license": "Apache-2.0",
       "archived": false,
       "toolchain": "",
       "stars_delta": 0
@@ -2041,6 +2125,18 @@
       "stars_delta": 0
     },
     {
+      "name": "ThreeBlood",
+      "slug": "ThreeNativeHQ/threeblood",
+      "category": "graphics-media",
+      "description": "Port of the Three.js r188 API to Blood on WebGPU for WebAssembly and native Linux.",
+      "stars": 1,
+      "homepage": "",
+      "license": "MIT",
+      "archived": false,
+      "toolchain": "",
+      "stars_delta": 0
+    },
+    {
       "name": "blood-fmt",
       "slug": "uhvesta/blood-fmt",
       "category": "editors-packaging",
@@ -2074,6 +2170,42 @@
       "license": "MIT",
       "archived": false,
       "toolchain": "",
+      "stars_delta": 0
+    },
+    {
+      "name": "blood-edict",
+      "slug": "ahmethacibalgil/blood-edict",
+      "category": "libraries",
+      "description": "Default-deny RBAC and ABAC authorization library for Blood with HTTP/MCP adapters and pkg/verify policy checks.",
+      "stars": 0,
+      "homepage": "",
+      "license": "MIT",
+      "archived": false,
+      "toolchain": "0.0.26",
+      "stars_delta": 0
+    },
+    {
+      "name": "blood-tls-client",
+      "slug": "ahmethacibalgil/blood-tls-client",
+      "category": "browsers-web",
+      "description": "Experimental HTTP client library reproducing browser TLS, HTTP/2, and HTTP/3 fingerprints via tls-client bindings.",
+      "stars": 0,
+      "homepage": "",
+      "license": "MIT",
+      "archived": false,
+      "toolchain": "0.0.26",
+      "stars_delta": 0
+    },
+    {
+      "name": "harun",
+      "slug": "ahmethacibalgil/harun",
+      "category": "cli-tui",
+      "description": "Replays browser DevTools cURL requests with authentic TLS, HTTP/2, and HTTP/3 browser fingerprints.",
+      "stars": 0,
+      "homepage": "",
+      "license": "MIT",
+      "archived": false,
+      "toolchain": "0.0.26",
       "stars_delta": 0
     },
     {
