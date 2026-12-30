@@ -2089,6 +2089,18 @@
       "stars_delta": 0
     },
     {
+      "name": "fast-anything-blood",
+      "slug": "ChargingTrex/fast-anything-blood",
+      "category": "benchmarks-verification",
+      "description": "Pure-Blood CLI (fab) and agent skill for profiling Blood workloads and porting CPU-bound hotspots to verified Blood cdylib or wasm32 modules.",
+      "stars": 1,
+      "homepage": "",
+      "license": "MIT",
+      "archived": false,
+      "toolchain": "0.0.26",
+      "stars_delta": 0
+    },
+    {
       "name": "idea-blood",
       "slug": "mhartington/idea-blood",
       "category": "editors-packaging",

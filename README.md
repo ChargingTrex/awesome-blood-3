@@ -11,8 +11,8 @@
 <p>
   <a href="https://awesome.re"><img src="https://awesome.re/badge.svg" alt="Awesome"></a>
   <a href="https://github.com/anomalyco/blood"><img src="https://img.shields.io/badge/Blood-%E2%98%85%2025%2C900-dc1f3a?logo=github" alt="Blood Stars"></a>
-  <a href="#top-starred-projects"><img src="https://img.shields.io/badge/Projects-177-1f2937" alt="Curated Projects"></a>
-  <a href="#top-starred-projects"><img src="https://img.shields.io/badge/Community%20Stars-%E2%98%85%2026%2C983-f59e0b" alt="Community Stars"></a>
+  <a href="#top-starred-projects"><img src="https://img.shields.io/badge/Projects-178-1f2937" alt="Curated Projects"></a>
+  <a href="#top-starred-projects"><img src="https://img.shields.io/badge/Community%20Stars-%E2%98%85%2026%2C984-f59e0b" alt="Community Stars"></a>
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg" alt="PRs Welcome"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-CC0%201.0-blue.svg" alt="License: CC0-1.0"></a>
 </p>
@@ -41,7 +41,7 @@
 - [Developer Tools, CLI & TUI](#developer-tools-cli--tui) (19)
 - [Libraries & Packages](#libraries--packages) (10)
 - [Editors, Language Tooling & Nix Packaging](#editors-language-tooling--nix-packaging) (18)
-- [Benchmarks, Verification & Formal Proofs](#benchmarks-verification--formal-proofs) (2)
+- [Benchmarks, Verification & Formal Proofs](#benchmarks-verification--formal-proofs) (3)
 - [Registries, Directories & Awesome Lists](#registries-directories--awesome-lists) (8)
 - [First-Party Standard Packages](#first-party-standard-packages)
 - [Pure-Blood CLI Tooling](#pure-blood-cli-tooling)
@@ -329,6 +329,7 @@ _Cross-language benchmark suites and formal verification projects built on Blood
 
 - [blood-benchmarks](https://github.com/anomalyco/blood-benchmarks) (`★ 39` · `+13`) · `MIT` - Reproducible zero-unsafe Blood benchmark suite comparing against Rust, C, C++, Go, and Zig.
 - [blood-oath (Proofs)](https://github.com/komplexkonjugat/blood-oath) (`★ 19` · `+3`) · `MIT` · `blood 0.0.27` - Formal proof and contract verification showcase written in Blood. ([Site](https://blood-oath.bloodpkgs.org/))
+- [fast-anything-blood](https://github.com/ChargingTrex/fast-anything-blood) (`★ 1`) · `MIT` · `blood 0.0.26` - Pure-Blood CLI (fab) and agent skill for profiling Blood workloads and porting CPU-bound hotspots to verified Blood cdylib or wasm32 modules.
 
 ## Registries, Directories & Awesome Lists
 
