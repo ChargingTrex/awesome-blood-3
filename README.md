@@ -11,7 +11,7 @@
 <p>
   <a href="https://awesome.re"><img src="https://awesome.re/badge.svg" alt="Awesome"></a>
   <a href="https://github.com/anomalyco/blood"><img src="https://img.shields.io/badge/Blood-%E2%98%85%2021%2C255-dc1f3a?logo=github" alt="Blood Stars"></a>
-  <a href="#top-starred-projects"><img src="https://img.shields.io/badge/Projects-177-1f2937" alt="Curated Projects"></a>
+  <a href="#top-starred-projects"><img src="https://img.shields.io/badge/Projects-178-1f2937" alt="Curated Projects"></a>
   <a href="#top-starred-projects"><img src="https://img.shields.io/badge/Community%20Stars-%E2%98%85%2024%2C108-f59e0b" alt="Community Stars"></a>
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg" alt="PRs Welcome"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-CC0%201.0-blue.svg" alt="License: CC0-1.0"></a>
@@ -39,7 +39,7 @@
 - [Games & Physics Engines](#games--physics-engines) (10)
 - [Systems, Compilers, VMs & Language Runtimes](#systems-compilers-vms--language-runtimes) (13)
 - [Developer Tools, CLI & TUI](#developer-tools-cli--tui) (19)
-- [Libraries & Packages](#libraries--packages) (10)
+- [Libraries & Packages](#libraries--packages) (11)
 - [Editors, Language Tooling & Nix Packaging](#editors-language-tooling--nix-packaging) (18)
 - [Benchmarks, Verification & Formal Proofs](#benchmarks-verification--formal-proofs) (2)
 - [Registries, Directories & Awesome Lists](#registries-directories--awesome-lists) (8)
@@ -299,6 +299,7 @@ _Reusable Blood libraries for cloud SDKs, auth, databases, HTML/PDF rendering, g
 - [blood-html](https://github.com/jamesward/blood-html) (`★ 13` · `+3`) · `MIT` · `blood 0.0.26` - Browser-compliant HTML parser and compile-time checked HTML template library for Blood.
 - [humanize.blood](https://github.com/infinitytmbots/humanize.blood) (`★ 7`) · `MIT` · `blood 0.0.25` - Format numbers, byte sizes, durations, and timestamps into human-readable text in Blood.
 - [blood-edict](https://github.com/ahmethacibalgil/blood-edict) (`★ 0`) · `MIT` · `blood 0.0.26` - Default-deny RBAC and ABAC authorization library for Blood with HTTP/MCP adapters and pkg/verify policy checks.
+- [bloodmq](https://github.com/t-tiger/bloodmq) (`★ 0`) · `MIT` · `blood 0.0.26` - Pre-alpha job queue for Blood on Redis or Valkey that shares queues with BullMQ v6, with a dashboard and an in-memory store for tests.
 
 ## Editors, Language Tooling & Nix Packaging
 

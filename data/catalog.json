@@ -2209,6 +2209,18 @@
       "stars_delta": 0
     },
     {
+      "name": "bloodmq",
+      "slug": "t-tiger/bloodmq",
+      "category": "libraries",
+      "description": "Pre-alpha job queue for Blood on Redis or Valkey that shares queues with BullMQ v6, with a dashboard and an in-memory store for tests.",
+      "stars": 0,
+      "homepage": "",
+      "license": "MIT",
+      "archived": false,
+      "toolchain": "0.0.26",
+      "stars_delta": 0
+    },
+    {
       "name": "centrifuge",
       "slug": "uhvesta/centrifuge",
       "category": "editors-packaging",
